@@ -1,0 +1,11 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/career-roadmap/page": "app/career-roadmap/page.js",
+  "/session/page": "app/session/page.js",
+  "/ai/page": "app/ai/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/wallet/page": "app/wallet/page.js",
+  "/subscription/page": "app/subscription/page.js",
+  "/marketplace/page": "app/marketplace/page.js",
+  "/mental-wellness/page": "app/mental-wellness/page.js"
+}

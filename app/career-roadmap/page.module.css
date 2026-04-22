@@ -1,0 +1,520 @@
+.content {
+  padding: 24px;
+}
+
+.pageHeader {
+  margin-bottom: 20px;
+}
+
+.pageTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.pageSubtitle {
+  font-size: 13px;
+  color: var(--text2);
+  margin-top: 4px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  align-items: start;
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 16px;
+}
+
+.timelineCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tlDot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.tlDotDone {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+.tlDotLocked {
+  background: var(--bg);
+  border-color: var(--border);
+  color: var(--text3);
+}
+
+.tlLine {
+  width: 2px;
+  flex: 1;
+  background: var(--border);
+  min-height: 16px;
+}
+
+.tlLineDone {
+  background: var(--teal);
+}
+
+/* Stage Cards */
+.stageCard {
+  flex: 1;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+
+.stageCardActive {
+  border: 2px solid var(--teal);
+}
+
+.stageCardLocked {
+  border: 1px solid var(--border);
+  opacity: 0.65;
+}
+
+.stageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.stageName {
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.stageNameMuted {
+  color: var(--text2);
+}
+
+.stageBadge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.badgeInProgress {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badgeLocked {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.stageDesc {
+  font-size: 12px;
+  color: var(--text2);
+  margin-bottom: 12px;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.progressLabel {
+  color: var(--text2);
+}
+
+.progressPct {
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+.progressBar {
+  height: 6px;
+  background: var(--bg);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--teal), #5dcaa5);
+}
+
+/* Tasks */
+.taskRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border2);
+}
+
+.taskRow:last-child {
+  border-bottom: none;
+}
+
+.taskLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.taskCheck {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--border);
+  border-radius: 4px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9fafb;
+  color: var(--text3);
+}
+
+.taskCheckDone {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+.taskName {
+  font-size: 13px;
+  font-weight: 500;
+  display: block;
+}
+
+.taskDone {
+  text-decoration: line-through;
+  color: var(--text3);
+}
+
+.taskNameLocked {
+  color: var(--text3);
+}
+
+.tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 99px;
+  display: inline-block;
+  margin-top: 2px;
+}
+
+.tag_science {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.tag_maths {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.tag_video {
+  background: var(--coral-light);
+  color: var(--coral);
+}
+
+.lockedText {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text3);
+  flex-shrink: 0;
+}
+
+.continueBtn {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--teal);
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.scoreBadge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 3px solid var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.scoreNum {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--teal-dark);
+  line-height: 1;
+}
+
+.scoreLabel {
+  font-size: 8px;
+  color: var(--text3);
+}
+
+.completedBadge {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #86efac;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Right panel */
+.rightPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rightCard {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.rightCardLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text2);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+  justify-content: center;
+}
+
+/* Donut */
+.donutWrap {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 14px;
+}
+
+.donutCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.donutPct {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--amber);
+  line-height: 1;
+}
+
+.donutSub {
+  font-size: 10px;
+  color: var(--text3);
+}
+
+.statsRow {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statNum {
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--font-head);
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--text2);
+}
+
+/* Special Rec */
+.specHeadline {
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.specDesc {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.specProfile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.specAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fee2e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #9f1239;
+  flex-shrink: 0;
+}
+
+.specName {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.specRole {
+  font-size: 11px;
+  color: var(--text2);
+}
+
+.specRating {
+  font-size: 12px;
+  color: var(--amber);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 2px;
+}
+
+.bookSessionBtn {
+  width: 100%;
+  padding: 10px;
+  background: var(--teal-dark);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: opacity 0.15s;
+}
+
+.bookSessionBtn:hover {
+  opacity: 0.9;
+}
+
+/* Resources */
+.resItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border2);
+  cursor: pointer;
+}
+
+.resItem:last-child {
+  border-bottom: none;
+}
+
+.resIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.resIconRed {
+  background: #fee2e2;
+}
+
+.resInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.resName {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resSub {
+  font-size: 11px;
+  color: var(--text2);
+}
+
+.resAction {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

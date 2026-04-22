@@ -1,0 +1,58 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --teal: #1d9e75;
+  --teal-light: #e1f5ee;
+  --teal-dark: #0f6e56;
+  --amber: #ef9f27;
+  --amber-light: #faeeda;
+  --coral: #d85a30;
+  --coral-light: #faece7;
+  --green: #639922;
+  --green-light: #eaf3de;
+  --purple: #7f77dd;
+  --purple-light: #eeedfe;
+  --bg: #f8f9fa;
+  --bg-card: #fff;
+  --sidebar: #fff;
+  --text: #1a1a1a;
+  --text2: #6b7280;
+  --text3: #9ca3af;
+  --border: #e5e7eb;
+  --border2: #f3f4f6;
+  --font: var(--font-dm-sans), 'DM Sans', sans-serif;
+  --font-head: var(--font-sora), 'Sora', sans-serif;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+html,
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+button {
+  font-family: var(--font);
+  cursor: pointer;
+}
+
+input {
+  font-family: var(--font);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

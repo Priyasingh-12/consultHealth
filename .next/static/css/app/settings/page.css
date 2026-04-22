@@ -1,0 +1,297 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/Sidebar.module.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************/
+.Sidebar_sidebar__G7Mzs {
+  width: 220px;
+  min-width: 220px;
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.Sidebar_logo__DG6Dm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid var(--border2);
+}
+
+.Sidebar_logoIcon__P7jBu {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #1d9e75, #0f6e56);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.Sidebar_logoText__J5bd_ {
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.Sidebar_nav__9EDqy {
+  flex: 1 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.Sidebar_navSection__yXq_f {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+
+.Sidebar_navSectionBorder__9zMh5 {
+  border-top: 1px solid var(--border2);
+  padding-top: 14px;
+}
+
+.Sidebar_navItem__eIm4b {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: var(--text2);
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: all 0.15s;
+  text-decoration: none;
+}
+
+.Sidebar_navItem__eIm4b:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.Sidebar_navItem__eIm4b.Sidebar_active__Bfm7L {
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+
+.Sidebar_navItem__eIm4b svg {
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+.Sidebar_navItem__eIm4b.Sidebar_active__Bfm7L svg {
+  opacity: 1;
+}
+
+.Sidebar_footer__TtSk7 {
+  padding: 14px 12px;
+  border-top: 1px solid var(--border2);
+}
+
+.Sidebar_userCard__TuzXJ {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Sidebar_avatar__WaU_g {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7f77dd, #534ab7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.Sidebar_userInfo__WMvHw {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1;
+  min-width: 0;
+}
+
+.Sidebar_userName__CXibV {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.Sidebar_badge__DwPog {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--teal-dark);
+  background: var(--teal-light);
+  padding: 1px 6px;
+  border-radius: 99px;
+  display: inline-block;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.Sidebar_moreIcon__ekn6m {
+  color: var(--text3);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/Topbar.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.Topbar_topbar__U6ndT {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.Topbar_searchBar__TLolY {
+  flex: 1 1;
+  max-width: 380px;
+  position: relative;
+}
+
+.Topbar_searchBar__TLolY input {
+  width: 100%;
+  padding: 8px 12px 8px 36px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.Topbar_searchBar__TLolY input:focus {
+  border-color: #a3d9c4;
+}
+
+.Topbar_searchIcon__mVNqN {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text3);
+}
+
+.Topbar_right__c_p_6 {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Topbar_iconBtn__LIgLD {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+  color: var(--text2);
+}
+
+.Topbar_iconBtn__LIgLD:hover {
+  background: var(--bg);
+}
+
+.Topbar_upgradeBtn__SsPWe {
+  padding: 7px 16px;
+  background: var(--text);
+  color: white;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  transition: opacity 0.15s;
+}
+
+.Topbar_upgradeBtn__SsPWe:hover {
+  opacity: 0.85;
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/AppShell.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.AppShell_shell__29AOA {
+  display: flex;
+  min-height: 100vh;
+}
+
+.AppShell_main__0ArdA {
+  flex: 1 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.AppShell_scroll__db1ao {
+  flex: 1 1;
+  overflow-y: auto;
+  height: calc(100vh - 58px);
+}
+
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/stub.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.stub_stub__YBVGX {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 58px);
+  padding: 40px 24px;
+  text-align: center;
+  gap: 12px;
+}
+
+.stub_icon__PLNZu {
+  font-size: 48px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stub_title__4Ws_p {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.stub_desc__y5gL1 {
+  font-size: 14px;
+  color: var(--text2);
+  max-width: 360px;
+  line-height: 1.6;
+}
+
